@@ -63,3 +63,5 @@ A：可以，文件命名必须是 `README.md`，仓库会自动渲染展示。
 
 ## 🔗 超链接示例
 [访问我的GitHub仓库](https://github.com/XiongJiang1111/md-demoxj)
+
+## 🖼️ 图片示例
